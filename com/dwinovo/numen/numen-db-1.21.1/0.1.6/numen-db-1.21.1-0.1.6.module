@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-db-1.21.1",
+    "version": "0.1.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.21.1",
+          "version": {
+            "requires": "0.1.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6.jar",
+          "url": "numen-db-1.21.1-0.1.6.jar",
+          "size": 16769,
+          "sha512": "0ea616f2f8b3dafc588de39265af1cb294d2f5295f349a46e38f3731adb50dca6c6886a8e52a4994488a8888fe3a9024dcfe64ded0a4e0efda7439fa47a8638c",
+          "sha256": "07f2ab20c48d087edf3abfb84a0ab895b39592396348e383fbcaaaf1f38fe3e2",
+          "sha1": "2c0a8eac9e6b92f30f425e43eb24ee6b908d147a",
+          "md5": "d81a8880f6552ee7d3f5ad0b09da409c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.21.1",
+          "version": {
+            "requires": "0.1.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6.jar",
+          "url": "numen-db-1.21.1-0.1.6.jar",
+          "size": 16769,
+          "sha512": "0ea616f2f8b3dafc588de39265af1cb294d2f5295f349a46e38f3731adb50dca6c6886a8e52a4994488a8888fe3a9024dcfe64ded0a4e0efda7439fa47a8638c",
+          "sha256": "07f2ab20c48d087edf3abfb84a0ab895b39592396348e383fbcaaaf1f38fe3e2",
+          "sha1": "2c0a8eac9e6b92f30f425e43eb24ee6b908d147a",
+          "md5": "d81a8880f6552ee7d3f5ad0b09da409c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6-sources.jar",
+          "url": "numen-db-1.21.1-0.1.6-sources.jar",
+          "size": 12052,
+          "sha512": "fce439f57ab0729465db34e55804a0733f9f11c31284c9108e8374a9fa60a1fa7febb4e82c2ee9985ab3dd32a2778adcba182e86f5ee2ca6f950b0767cfd3b4e",
+          "sha256": "460e526c96682d2d2a59e0d90a7533053991ff0b86e7e8ea7268f0cd8110b5ca",
+          "sha1": "0c4ddc619797023890a1830d7f41bbdd8ab675f0",
+          "md5": "18a9c7cdf834bfeff25388c14ff4ef03"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6-javadoc.jar",
+          "url": "numen-db-1.21.1-0.1.6-javadoc.jar",
+          "size": 121068,
+          "sha512": "b80f6c9eb701294717ed2ab65f3f3d1fb4b9e838d4239ed8f0edb23186fb73d57111ef4ca88f55f10e8acc263d72329f4b99a8a77047ef4e0df047e655d929d8",
+          "sha256": "ca3961719efb75f845763f1a60b274d4d671125d85f408fb67d7bcf93cc4b34a",
+          "sha1": "652024944313af8435e3f86ef941761ff3b8baeb",
+          "md5": "1479ba067daa057a24840cdb4fb8722b"
+        }
+      ]
+    }
+  ]
+}

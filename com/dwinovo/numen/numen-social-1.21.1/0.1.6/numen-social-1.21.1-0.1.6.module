@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-social-1.21.1",
+    "version": "0.1.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.21.1",
+          "version": {
+            "requires": "0.1.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-social-1.21.1-0.1.6.jar",
+          "url": "numen-social-1.21.1-0.1.6.jar",
+          "size": 62989,
+          "sha512": "3b394ebafff4a08fad5bf064ea6e5b133e5135c02c170eb7d34f2da60fb227e22e10e7e61af19329db804014be167c4ff99a0d098c1ed01bac6b05a23e3a11e9",
+          "sha256": "f9fb45edd60a2535cbc25d3b71fc37825a114f231ccd592e5219ea161dac2540",
+          "sha1": "5b102ee7fde22d4080573ec93f5741fa30d048a9",
+          "md5": "1be4de4cd250a453d2a372ad354165f1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.21.1",
+          "version": {
+            "requires": "0.1.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-social-1.21.1-0.1.6.jar",
+          "url": "numen-social-1.21.1-0.1.6.jar",
+          "size": 62989,
+          "sha512": "3b394ebafff4a08fad5bf064ea6e5b133e5135c02c170eb7d34f2da60fb227e22e10e7e61af19329db804014be167c4ff99a0d098c1ed01bac6b05a23e3a11e9",
+          "sha256": "f9fb45edd60a2535cbc25d3b71fc37825a114f231ccd592e5219ea161dac2540",
+          "sha1": "5b102ee7fde22d4080573ec93f5741fa30d048a9",
+          "md5": "1be4de4cd250a453d2a372ad354165f1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-social-1.21.1-0.1.6-sources.jar",
+          "url": "numen-social-1.21.1-0.1.6-sources.jar",
+          "size": 29427,
+          "sha512": "fae7d907a34732b513660e242f05583615dfdc18a63a12481d648018edb157797ba378012b578b825526a873277ae1ec8bbbc4e6ba32426af5af65024a7dee67",
+          "sha256": "f86aa4c4987adcf467174a8e88228566e96dde877902f18ced6668511747be34",
+          "sha1": "02b4f7acba962e98039633dbb0ea1bb0a4bad217",
+          "md5": "39bda6ed5d73a1f017c2edd4bd6f0177"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-social-1.21.1-0.1.6-javadoc.jar",
+          "url": "numen-social-1.21.1-0.1.6-javadoc.jar",
+          "size": 236782,
+          "sha512": "4688d1e4cd4c1c3a9eebaa6e86027e98989f0f1509af277d244e5553f26d2ec4d5dbbcf1b07810aa975cc95ebd78360d601757a4a59787ac2e86e636c2e0bafe",
+          "sha256": "907891f257ee5fbb0f3b5db13bdd263dc2b0a11e81098119bdc3e301159b19ea",
+          "sha1": "ddc6cd55cccbf949d7ecf217dcb5a049564822f3",
+          "md5": "54b73da27247de2a0bdd8c37a112b79e"
+        }
+      ]
+    }
+  ]
+}
