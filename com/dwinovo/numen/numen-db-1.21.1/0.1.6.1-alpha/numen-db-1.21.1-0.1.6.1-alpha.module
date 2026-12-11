@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-db-1.21.1",
+    "version": "0.1.6.1-alpha",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-db-1.21.1-0.1.6.1-alpha.jar",
+          "size": 17371,
+          "sha512": "3e6d0d713fc2125818a16c48ed194213af630f2e18d7b0a53433b67a81d7931d1bd2b44f7b6178d0b511e3e33ef91284c3c49b9ad7834a04b1cdebaa7925d018",
+          "sha256": "14f640e373b01f51b4a870c03e3e888bc6423122177c9d2fce7f6b948caba940",
+          "sha1": "2373496d6fabe4e8c4dbe3392fbc4cfc420fe68e",
+          "md5": "35b2133179edd0d077fc4f72e7eb4187"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-db-1.21.1-0.1.6.1-alpha.jar",
+          "size": 17371,
+          "sha512": "3e6d0d713fc2125818a16c48ed194213af630f2e18d7b0a53433b67a81d7931d1bd2b44f7b6178d0b511e3e33ef91284c3c49b9ad7834a04b1cdebaa7925d018",
+          "sha256": "14f640e373b01f51b4a870c03e3e888bc6423122177c9d2fce7f6b948caba940",
+          "sha1": "2373496d6fabe4e8c4dbe3392fbc4cfc420fe68e",
+          "md5": "35b2133179edd0d077fc4f72e7eb4187"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6.1-alpha-sources.jar",
+          "url": "numen-db-1.21.1-0.1.6.1-alpha-sources.jar",
+          "size": 12538,
+          "sha512": "1ce7dab68831c5098a001f91f20df554baa0930b47dd661d8ee292b03bad608ca97886bb267494d836a01e1871d5f661309f2816eb21d38f35c44a478c46412f",
+          "sha256": "e14585dec17b3aec99f9558460f4cd40bc55a7666d56eedd942bac51e9d80dc1",
+          "sha1": "8cb16cef065fc4c8e28c4b7aa618551abcb408d3",
+          "md5": "9d2879da28414f6cf05e5480f8e4a63e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-db-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "url": "numen-db-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "size": 121582,
+          "sha512": "03a982631b9e2da52b8b5b808ef763ea29b0affecbb0b683dd44e1017202d7a0f4bba15093d85ffcc829873e1b276dea1c2c1bb5bb9703816569f19bf1ca288a",
+          "sha256": "71e5e1649addc069a75c42af58ca2487bec170d411ec4f18ee47d289900a25bc",
+          "sha1": "8a68fd87cc3b0937f084f6cc96f751bfa49b7e98",
+          "md5": "7a3b1fe841ad09262976c31311ea794b"
+        }
+      ]
+    }
+  ]
+}

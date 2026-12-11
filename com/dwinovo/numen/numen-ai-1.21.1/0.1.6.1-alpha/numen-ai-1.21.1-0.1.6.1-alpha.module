@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-ai-1.21.1",
+    "version": "0.1.6.1-alpha",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.9"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-ai-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-ai-1.21.1-0.1.6.1-alpha.jar",
+          "size": 780005,
+          "sha512": "6f8d523b00648462d5fb947a2330727fcc7fb23fd21df06b4e0f287fc3e7a8e7b10effd8eda9a4768c3ab290a17980031a19f26c959aa89451bfe22498e694cf",
+          "sha256": "aaee58d1a6895ad048a6cce7e98382459d07b2f9e02ed77a433af75de83fa67f",
+          "sha1": "6951ae457f802c0df06c411655856aff0891c3ee",
+          "md5": "c611ef73e6ac47c413f722803b6cd264"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.9"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-ai-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-ai-1.21.1-0.1.6.1-alpha.jar",
+          "size": 780005,
+          "sha512": "6f8d523b00648462d5fb947a2330727fcc7fb23fd21df06b4e0f287fc3e7a8e7b10effd8eda9a4768c3ab290a17980031a19f26c959aa89451bfe22498e694cf",
+          "sha256": "aaee58d1a6895ad048a6cce7e98382459d07b2f9e02ed77a433af75de83fa67f",
+          "sha1": "6951ae457f802c0df06c411655856aff0891c3ee",
+          "md5": "c611ef73e6ac47c413f722803b6cd264"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-ai-1.21.1-0.1.6.1-alpha-sources.jar",
+          "url": "numen-ai-1.21.1-0.1.6.1-alpha-sources.jar",
+          "size": 718517,
+          "sha512": "c42f64010a5b8279df99e6aa9602279f086a1454a7ba325352ec6388513034011322d8a3e7250c41a507b57b87d2aa3583b209ca33a658a881304970809b1092",
+          "sha256": "14fb66a51b8951705144c7437324cf3ebd56a25de7c601f1d9f58581e42e64cb",
+          "sha1": "2199a36cde5dba15f98b1eb0f5efecbea0fb6dea",
+          "md5": "52b55715c24afc0036c107790a444232"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-ai-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "url": "numen-ai-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "size": 502902,
+          "sha512": "8032e36756b988b87706ebe663a1a83ac21a22fb506aa987dc3511e69587cfaa9c659a68fbca7f87f586310336afb5908f986c50bce1b789a79980af49377441",
+          "sha256": "e854829a53571fc1a8b6caffa2deb88152986af86ab68e4b4926d579105a57bf",
+          "sha1": "831e33f3f6e2146b477c71bd42a44ddcce5ef92f",
+          "md5": "4fab2efdaf77edef2790aa1734412a42"
+        }
+      ]
+    }
+  ]
+}

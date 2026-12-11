@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-agent-1.21.1",
+    "version": "0.1.6.1-alpha",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-script-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-agent-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-agent-1.21.1-0.1.6.1-alpha.jar",
+          "size": 144704,
+          "sha512": "0e38a0ac1dee97c36785dacfde40fb8449d218ff0ac33c57a4158095b7dad989936fc7cc70b8a547d55ae752d2ee3d1e0470b4bf5bcbbb0f6c2523c50848d28e",
+          "sha256": "b51b75baf9ac4a0a0e15f94554ac80ff37ded2a516e1326634238932ae1a92ce",
+          "sha1": "b6469eab352e2aa0821099dfff1722a9648e7e2f",
+          "md5": "746a45d16dfcfaee38127348203f21be"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-script-1.21.1",
+          "version": {
+            "requires": "0.1.6.1-alpha"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-agent-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-agent-1.21.1-0.1.6.1-alpha.jar",
+          "size": 144704,
+          "sha512": "0e38a0ac1dee97c36785dacfde40fb8449d218ff0ac33c57a4158095b7dad989936fc7cc70b8a547d55ae752d2ee3d1e0470b4bf5bcbbb0f6c2523c50848d28e",
+          "sha256": "b51b75baf9ac4a0a0e15f94554ac80ff37ded2a516e1326634238932ae1a92ce",
+          "sha1": "b6469eab352e2aa0821099dfff1722a9648e7e2f",
+          "md5": "746a45d16dfcfaee38127348203f21be"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-agent-1.21.1-0.1.6.1-alpha-sources.jar",
+          "url": "numen-agent-1.21.1-0.1.6.1-alpha-sources.jar",
+          "size": 94553,
+          "sha512": "81051f137a49c05bb92100b78c8f2a48acdffdb73e2416bcf6fdcb349e683634897337d41dc0984ff023e0a9edd0ce3baea4efdd770c4603fa0e90c69ca01907",
+          "sha256": "dbb44f976690bec73e4c53866bb5a05a62b439efafa716caf5409f4b21b419a3",
+          "sha1": "d85a358e2ce302384f416e4264afa2f5095b9e62",
+          "md5": "11228577af31c5c4994ca97b6f5a1611"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-agent-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "url": "numen-agent-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "size": 478634,
+          "sha512": "c135cc7a0b67d33a5ad10418b1aed71a8273b78f7f586b8e9f85c9f8852a23acc3f0b9c498fabe293c3ee50e38f869c79e32e58c32437b0e9703dfa7cbf911db",
+          "sha256": "62f8e3d5b5c87e8aa283bcdbebaa26049a1095d8702c3b16a7aa705d18c2e7ed",
+          "sha1": "caefc0a4a7cc2e78eb6dff829b6e037299c87841",
+          "md5": "8899ff9d1cdc182738937912383e29bc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-ui-1.21.1",
+    "version": "0.1.6.1-alpha",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "numen-ui-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-ui-1.21.1-0.1.6.1-alpha.jar",
+          "size": 419785,
+          "sha512": "3e4a238990a77fce043295393cf6b99a6c10aaf88f8474385c8b92c9cc813f8150a097761ac55cad1a809061515095bc105da85208ae18d09e7ef16109c09277",
+          "sha256": "515a3c1b221c3a8adb203a222d83725b53254a759831f5d529700b3cd485e3f3",
+          "sha1": "a1163fd6b61ace8b968e41b1da96b5ad722c39a8",
+          "md5": "46d36345a7ccb7e6ad6cac7f7cadc039"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.commonmark",
+          "module": "commonmark",
+          "version": {
+            "requires": "0.30.1"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark-ext-gfm-strikethrough",
+          "version": {
+            "requires": "0.30.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-ui-1.21.1-0.1.6.1-alpha.jar",
+          "url": "numen-ui-1.21.1-0.1.6.1-alpha.jar",
+          "size": 419785,
+          "sha512": "3e4a238990a77fce043295393cf6b99a6c10aaf88f8474385c8b92c9cc813f8150a097761ac55cad1a809061515095bc105da85208ae18d09e7ef16109c09277",
+          "sha256": "515a3c1b221c3a8adb203a222d83725b53254a759831f5d529700b3cd485e3f3",
+          "sha1": "a1163fd6b61ace8b968e41b1da96b5ad722c39a8",
+          "md5": "46d36345a7ccb7e6ad6cac7f7cadc039"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-ui-1.21.1-0.1.6.1-alpha-sources.jar",
+          "url": "numen-ui-1.21.1-0.1.6.1-alpha-sources.jar",
+          "size": 230203,
+          "sha512": "297a4166c692f886cbb125b50bcdd4481e5220dc7fbad385f1027eadbe02c7b38aa1ca98a5c07bc3579e982a86faa6ad4ffb3b71862d3514c016c5743baf2d08",
+          "sha256": "7d4765107a2e2bbc0ece766ca104a7b5464d71b665554c6a4bd97b0dd885aa5c",
+          "sha1": "3166a7b0359d89852bc01faf0d14b2e21b0410b1",
+          "md5": "c4bd4b9cfce2d55b23e6ca6238ed8bc8"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-ui-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "url": "numen-ui-1.21.1-0.1.6.1-alpha-javadoc.jar",
+          "size": 968735,
+          "sha512": "f5e54e474753c16bf228de88c3a7bea538b9693cc4c4262a1a3bdc9631a3c8df24eb1ef432ed3853a73a8a93aa4750f010567ac5494cd07339ee997c651537bb",
+          "sha256": "d33a1d702b1642f4555b1b2bbc049f0b75abedd03e52480a6b840bd56a72629c",
+          "sha1": "00fc8c75c6cea2ee478b87838ea1cb1a3e0c79fc",
+          "md5": "6cc55d5df0ec6263664e14bb6159b72a"
+        }
+      ]
+    }
+  ]
+}
