@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-social-1.20.2",
+    "version": "0.1.6-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.20.2",
+          "version": {
+            "requires": "0.1.6-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-social-1.20.2-0.1.6-beta.jar",
+          "url": "numen-social-1.20.2-0.1.6-beta.jar",
+          "size": 63721,
+          "sha512": "57ea94688379d4c3f6b6bb37f3367bd0bd595b38079bcd1bd4d28def35766c06e95f876a9b83be7fd18b1986f75ffb2f31caf2eaa10577dd8489bbb303fb1666",
+          "sha256": "247006256766822d30b6e2e484ff6a057e925a57ccc1e1d064b9e05d072f6fed",
+          "sha1": "04ad30455c5013c6ba23663bdcf22d12ef66f66a",
+          "md5": "0ff5a63f01ca703e8975362953042ed7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.20.2",
+          "version": {
+            "requires": "0.1.6-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-social-1.20.2-0.1.6-beta.jar",
+          "url": "numen-social-1.20.2-0.1.6-beta.jar",
+          "size": 63721,
+          "sha512": "57ea94688379d4c3f6b6bb37f3367bd0bd595b38079bcd1bd4d28def35766c06e95f876a9b83be7fd18b1986f75ffb2f31caf2eaa10577dd8489bbb303fb1666",
+          "sha256": "247006256766822d30b6e2e484ff6a057e925a57ccc1e1d064b9e05d072f6fed",
+          "sha1": "04ad30455c5013c6ba23663bdcf22d12ef66f66a",
+          "md5": "0ff5a63f01ca703e8975362953042ed7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-social-1.20.2-0.1.6-beta-sources.jar",
+          "url": "numen-social-1.20.2-0.1.6-beta-sources.jar",
+          "size": 29427,
+          "sha512": "fae7d907a34732b513660e242f05583615dfdc18a63a12481d648018edb157797ba378012b578b825526a873277ae1ec8bbbc4e6ba32426af5af65024a7dee67",
+          "sha256": "f86aa4c4987adcf467174a8e88228566e96dde877902f18ced6668511747be34",
+          "sha1": "02b4f7acba962e98039633dbb0ea1bb0a4bad217",
+          "md5": "39bda6ed5d73a1f017c2edd4bd6f0177"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-social-1.20.2-0.1.6-beta-javadoc.jar",
+          "url": "numen-social-1.20.2-0.1.6-beta-javadoc.jar",
+          "size": 223999,
+          "sha512": "ea6fa6b3fd5aa876538855e95f73060d47629f28c5a23e0cd898832ee8e5bfe394a03b2b8503e81b5afc4298f2108f39adc95f4aabb2fdcf3f15a562b9ee9635",
+          "sha256": "2ef3f08b07e3cfcb68064e116a79bfd18880495727582aef61ee7a302f8bb2ec",
+          "sha1": "8ad9729fb4728d82a8dc1357e25d5ad890d5d249",
+          "md5": "f0ece8cb4c53efa72cbdc66d56b2c483"
+        }
+      ]
+    }
+  ]
+}
