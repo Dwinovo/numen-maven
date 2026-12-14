@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen_minecraft-common-1.21.10",
+    "version": "0.1.6-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-common-1.21.10-0.1.6-beta.jar",
+          "url": "numen_minecraft-common-1.21.10-0.1.6-beta.jar",
+          "size": 1353772,
+          "sha512": "68cb80c3ef3a451e2d0e2b0a57c0bbc19f03707f046d5cbeae59bb4c7009c55f982871d559d8fabe05d792d6479d0dc2fc624ac62cbed3a9828098916a19f328",
+          "sha256": "a09a7d3ce5e4ea064106698c0964135ae98f9be85295ec76e533ed25db771632",
+          "sha1": "71d34dd0fbdcedeb78969cfa718293793c087e3e",
+          "md5": "0617b6b0852393a1b3e527ca331e64b2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-common-1.21.10-0.1.6-beta.jar",
+          "url": "numen_minecraft-common-1.21.10-0.1.6-beta.jar",
+          "size": 1353772,
+          "sha512": "68cb80c3ef3a451e2d0e2b0a57c0bbc19f03707f046d5cbeae59bb4c7009c55f982871d559d8fabe05d792d6479d0dc2fc624ac62cbed3a9828098916a19f328",
+          "sha256": "a09a7d3ce5e4ea064106698c0964135ae98f9be85295ec76e533ed25db771632",
+          "sha1": "71d34dd0fbdcedeb78969cfa718293793c087e3e",
+          "md5": "0617b6b0852393a1b3e527ca331e64b2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-common-1.21.10-0.1.6-beta-sources.jar",
+          "url": "numen_minecraft-common-1.21.10-0.1.6-beta-sources.jar",
+          "size": 935677,
+          "sha512": "e18e95c7ff92f5854bbfc974e3455cde209a84d70bb91fdf9971df769eab4637945132939931638019d025f08adab911c42b8e95c63e379da0eeb58d2b5d9038",
+          "sha256": "cd3abf8a75fd630f0d52922c6c0a5b4f709557ba335c489842a1f4aca7d34572",
+          "sha1": "bedbc36f065dea2e55cd5a2e84e05090af016d96",
+          "md5": "7249775e1eab144b8d469702181ca0f3"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-common-1.21.10-0.1.6-beta-javadoc.jar",
+          "url": "numen_minecraft-common-1.21.10-0.1.6-beta-javadoc.jar",
+          "size": 1851410,
+          "sha512": "95aedac53ee8a99c09ac2ab0abe905254ec17ccf3891344a463ca5d4a9ce709cdbfa2dfc6d01da55c006593e6c73e92c8b8b8de89fcf714d44235b331b39c0bb",
+          "sha256": "7d54229b666cb5a72c8d214079f94f09d60c7c008e2328c477b52ebfcd7b3afd",
+          "sha1": "2c365319e862819729b404d1a57685aee5df93e2",
+          "md5": "a8978cca6efeea7991fd70b1008223ac"
+        }
+      ]
+    }
+  ]
+}
