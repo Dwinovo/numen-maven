@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-records-1.21.8",
+    "version": "0.1.6-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.21.8",
+          "version": {
+            "requires": "0.1.6-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-records-1.21.8-0.1.6-beta.jar",
+          "url": "numen-records-1.21.8-0.1.6-beta.jar",
+          "size": 30188,
+          "sha512": "1c7d68008d47b6d9cbf5a06d91269ae365d06c04ddee61065dd12c5fd099eb690e905a83ffbe7fd999988a803f6a6c860e9d16a3898f42799ceae9511bcef9d6",
+          "sha256": "c45ca6fd7fed2de7e765a4567fdfcb176da11a8102be98c706cea702b14c7d06",
+          "sha1": "c6018e9d6a6e4e44198e91326d753fd7dc9f27af",
+          "md5": "198878dd72edbd42b72af296c13dbcab"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.21.8",
+          "version": {
+            "requires": "0.1.6-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-records-1.21.8-0.1.6-beta.jar",
+          "url": "numen-records-1.21.8-0.1.6-beta.jar",
+          "size": 30188,
+          "sha512": "1c7d68008d47b6d9cbf5a06d91269ae365d06c04ddee61065dd12c5fd099eb690e905a83ffbe7fd999988a803f6a6c860e9d16a3898f42799ceae9511bcef9d6",
+          "sha256": "c45ca6fd7fed2de7e765a4567fdfcb176da11a8102be98c706cea702b14c7d06",
+          "sha1": "c6018e9d6a6e4e44198e91326d753fd7dc9f27af",
+          "md5": "198878dd72edbd42b72af296c13dbcab"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-records-1.21.8-0.1.6-beta-sources.jar",
+          "url": "numen-records-1.21.8-0.1.6-beta-sources.jar",
+          "size": 13495,
+          "sha512": "e105f08991ef6ce6ce21249f70c75b93322b0c40b6c6674adc3a3837884438c431445af6e05d260c9829c7729df68b57ddc0b085e0f951d5ff340d12d4e433b0",
+          "sha256": "01402ba73bbcccf79114132433de3a6d5694c5f63ca6f819e320b10418123e8d",
+          "sha1": "95b797c15ac0a54fee524b894f6ee326d46e45bd",
+          "md5": "002547d73156e7f2255c09a7409a7961"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-records-1.21.8-0.1.6-beta-javadoc.jar",
+          "url": "numen-records-1.21.8-0.1.6-beta-javadoc.jar",
+          "size": 166997,
+          "sha512": "84ec385df95fba9f92b3f67bfb7699b67d03056fa1a5962beae3bc06e0f0796a3ac02ab2a6517a8e1fa2a80f14758ef99604658818bd9f2e33a3e01bba1d48e1",
+          "sha256": "986b20a22dd4e82256ed349cd2e2e779dd9023462841ade49789388723a9f97e",
+          "sha1": "99ddcd985e4ca21dcf50dd803927aeb489cfe79f",
+          "md5": "25f0112799a12413945290b3254b72d9"
+        }
+      ]
+    }
+  ]
+}
