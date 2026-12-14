@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-permission-26.1.2",
+    "version": "0.1.6-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-26.1.2",
+          "version": {
+            "requires": "0.1.6-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-permission-26.1.2-0.1.6-beta.jar",
+          "url": "numen-permission-26.1.2-0.1.6-beta.jar",
+          "size": 22105,
+          "sha512": "be2e67a37f2b7cf9044cb16e01594b6182d50596429163da9155bda2cfb24b6c0b81bec55275884a59f4b747fbd1a0a7f7f9560630121e433594b4e1806999e8",
+          "sha256": "fee988005f0df741d05441fab13ace6e7ef4088e39e07c35ce77066e3242ade7",
+          "sha1": "972d54308a0cc045cc4ba50b3c9e69565641fb88",
+          "md5": "5467dcf5344597257f0083b3db5a6dd3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-26.1.2",
+          "version": {
+            "requires": "0.1.6-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-permission-26.1.2-0.1.6-beta.jar",
+          "url": "numen-permission-26.1.2-0.1.6-beta.jar",
+          "size": 22105,
+          "sha512": "be2e67a37f2b7cf9044cb16e01594b6182d50596429163da9155bda2cfb24b6c0b81bec55275884a59f4b747fbd1a0a7f7f9560630121e433594b4e1806999e8",
+          "sha256": "fee988005f0df741d05441fab13ace6e7ef4088e39e07c35ce77066e3242ade7",
+          "sha1": "972d54308a0cc045cc4ba50b3c9e69565641fb88",
+          "md5": "5467dcf5344597257f0083b3db5a6dd3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-permission-26.1.2-0.1.6-beta-sources.jar",
+          "url": "numen-permission-26.1.2-0.1.6-beta-sources.jar",
+          "size": 9469,
+          "sha512": "c19c4571b97c015b26ebbc80099a379d844db2a6d9051ff3fc81b6731d64106d7f91e956e6a7405716feea8c7f8c976d9011892eef8334889276b97691eb6e00",
+          "sha256": "4beec1537545ce362e1116277a543e7f2a080781c102edbc67f07351e062455c",
+          "sha1": "229c199ad837b0621b5d03b2afd03c10b76dbea9",
+          "md5": "de6799aa41bb38886f73e7ed05b11b8c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-permission-26.1.2-0.1.6-beta-javadoc.jar",
+          "url": "numen-permission-26.1.2-0.1.6-beta-javadoc.jar",
+          "size": 4209603,
+          "sha512": "8be1d7bf4610c05f190b213f90d825f393475f6c7d14a59cc94891d2922c0e3d65855ccd063118d158a7558813f39cd4f93d5fbe5b47cd6839f3602d21b2daeb",
+          "sha256": "041ceb765ce4eb7b263ba5c5e66bd615da647d655319d01656f3aa89d4c9399a",
+          "sha1": "825f28fe81f93e5daa2acb2319cd2c256c42d2d3",
+          "md5": "b0f595f20837e6306dd959e621e4b930"
+        }
+      ]
+    }
+  ]
+}
