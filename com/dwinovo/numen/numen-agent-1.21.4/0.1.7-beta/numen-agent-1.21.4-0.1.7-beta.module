@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-agent-1.21.4",
+    "version": "0.1.7-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-1.21.4",
+          "version": {
+            "requires": "0.1.7-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-script-1.21.4",
+          "version": {
+            "requires": "0.1.7-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-agent-1.21.4-0.1.7-beta.jar",
+          "url": "numen-agent-1.21.4-0.1.7-beta.jar",
+          "size": 145747,
+          "sha512": "aee1b1fbb5b2c3904a128ec5d9c7be7f4d6254d8ae239b5f2826b8e7872f7129ebe40e30427b36db314be8056db3eefcb82466b08d0faee600f2f311d154f3be",
+          "sha256": "4c7c2ce2fb33653412ffe7bcd540caa023cdfc3359377a24279cde9f1611ab85",
+          "sha1": "a8de7d03d5b8a50b1e2e2c4a0050553e459bcb71",
+          "md5": "f7a03cd89646ebbebfdfea41af6099d5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-1.21.4",
+          "version": {
+            "requires": "0.1.7-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-script-1.21.4",
+          "version": {
+            "requires": "0.1.7-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-agent-1.21.4-0.1.7-beta.jar",
+          "url": "numen-agent-1.21.4-0.1.7-beta.jar",
+          "size": 145747,
+          "sha512": "aee1b1fbb5b2c3904a128ec5d9c7be7f4d6254d8ae239b5f2826b8e7872f7129ebe40e30427b36db314be8056db3eefcb82466b08d0faee600f2f311d154f3be",
+          "sha256": "4c7c2ce2fb33653412ffe7bcd540caa023cdfc3359377a24279cde9f1611ab85",
+          "sha1": "a8de7d03d5b8a50b1e2e2c4a0050553e459bcb71",
+          "md5": "f7a03cd89646ebbebfdfea41af6099d5"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-agent-1.21.4-0.1.7-beta-sources.jar",
+          "url": "numen-agent-1.21.4-0.1.7-beta-sources.jar",
+          "size": 95031,
+          "sha512": "54f765726b33918f075adc30be7e53055e8a2527d5b9d3d62983fead0572f956d9fa68ada041b70da97332dcb979b986e4200fccb5bca229965c7cfd36f975ef",
+          "sha256": "3b76213fbcf04d9598e45aa0ef7538cdfb1f789c4291210e4dfa1672a02d72a2",
+          "sha1": "590dd509b0aa147bbcfce1547eeb95f7c2d385bd",
+          "md5": "e18cf624480e1665f3e30bb86d6eff15"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-agent-1.21.4-0.1.7-beta-javadoc.jar",
+          "url": "numen-agent-1.21.4-0.1.7-beta-javadoc.jar",
+          "size": 480329,
+          "sha512": "59a2db4bd53c64b1cf62c166e0503f83d78f3792f966acaddf2fae8c404d471c4affaad1eee8468919f4e2ede3524fbb848003c76be04b6a933d5d58b46aa31c",
+          "sha256": "1eb26c602529bd7220225b9f281215803f26e9e5d8e666b4e3c85225ad53ef98",
+          "sha1": "8ef095359b40ea99ed66446f309ca49df8c2901a",
+          "md5": "acc37fdfe252d5edfa50c939313dd44a"
+        }
+      ]
+    }
+  ]
+}
