@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-lua-1.20.4",
+    "version": "0.1.7-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "numen-lua-1.20.4-0.1.7-beta.jar",
+          "url": "numen-lua-1.20.4-0.1.7-beta.jar",
+          "size": 288824,
+          "sha512": "0e6ad01ae919cb64d324e53c244c6269f9790d932b2dc360805f422b9f7d20a7f3f80d68c1c12ec231172f1fe9f83d26148c44ad9c3a6f9c431c9dc322c12e89",
+          "sha256": "c3e06ae4d30f447dfc7ad0fecb301fb21ec94689127f70809ec3b83f3eb7ab49",
+          "sha1": "efabed8a228889d35f93d96aa6b2ebca48b77bf0",
+          "md5": "76a42753261558af8771881e397845bd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-lua-1.20.4-0.1.7-beta.jar",
+          "url": "numen-lua-1.20.4-0.1.7-beta.jar",
+          "size": 288824,
+          "sha512": "0e6ad01ae919cb64d324e53c244c6269f9790d932b2dc360805f422b9f7d20a7f3f80d68c1c12ec231172f1fe9f83d26148c44ad9c3a6f9c431c9dc322c12e89",
+          "sha256": "c3e06ae4d30f447dfc7ad0fecb301fb21ec94689127f70809ec3b83f3eb7ab49",
+          "sha1": "efabed8a228889d35f93d96aa6b2ebca48b77bf0",
+          "md5": "76a42753261558af8771881e397845bd"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-lua-1.20.4-0.1.7-beta-sources.jar",
+          "url": "numen-lua-1.20.4-0.1.7-beta-sources.jar",
+          "size": 186172,
+          "sha512": "7941b03cf86ab553a4f64b4e8af5a1a14b50b0f92c7f141b5500ea294dca2a14052cdb95f5761fda91af5dac9be812f0b2002679db3c5f4e4e39029bf29ad2c3",
+          "sha256": "b1b350eb1dae64f27f5a4d0f75163ee4206bb8a13e51b968fca130b132b4f9d2",
+          "sha1": "f727674bc3ebc2c6deaff0cc73551fbdd462940c",
+          "md5": "55667ded397edc1f76167a47b136e6dd"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-lua-1.20.4-0.1.7-beta-javadoc.jar",
+          "url": "numen-lua-1.20.4-0.1.7-beta-javadoc.jar",
+          "size": 575855,
+          "sha512": "5c221c97a61b49d56dc38b2ac3b455b2bcfd81a917f06a1c82aa675280e738b7b1ac7bec7a42aa090fbec4588f2493f65e69bf361611d3b35f75c96d498b950d",
+          "sha256": "d7bb5ca9f219c714ffdb2f9c6f6de5262f8c1861995aa79133a83afb71d711bc",
+          "sha1": "b3a0cb9cca148167f5a642275c9b1fe1bc4982ab",
+          "md5": "1649c4a4a79a0cc0e1cebce9f1fb2c5a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-store-1.20.4",
+    "version": "0.1.7-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-store-1.20.4-0.1.7-beta.jar",
+          "url": "numen-store-1.20.4-0.1.7-beta.jar",
+          "size": 29951,
+          "sha512": "dc19432178ccdfe3b33f59a50f328865931abf23a4121fd6832f586d9d4fafbff164bc328de8a5340970962bc33bb4025a98ec5cb31f84bff1d70e4325fb8f79",
+          "sha256": "f2654316390e26729ad8b58f80c0b399ebea33acc8e9d1959c1b1f8e55d3affd",
+          "sha1": "8e9aa9babd1b8b38dd417a0cccec8224ef0de7a0",
+          "md5": "fcadbc0930feebb28d0b1c76ea8355f4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-store-1.20.4-0.1.7-beta.jar",
+          "url": "numen-store-1.20.4-0.1.7-beta.jar",
+          "size": 29951,
+          "sha512": "dc19432178ccdfe3b33f59a50f328865931abf23a4121fd6832f586d9d4fafbff164bc328de8a5340970962bc33bb4025a98ec5cb31f84bff1d70e4325fb8f79",
+          "sha256": "f2654316390e26729ad8b58f80c0b399ebea33acc8e9d1959c1b1f8e55d3affd",
+          "sha1": "8e9aa9babd1b8b38dd417a0cccec8224ef0de7a0",
+          "md5": "fcadbc0930feebb28d0b1c76ea8355f4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-store-1.20.4-0.1.7-beta-sources.jar",
+          "url": "numen-store-1.20.4-0.1.7-beta-sources.jar",
+          "size": 16676,
+          "sha512": "f89449274f2e27ce0591a5bf88cc559543692e8f6cde952cca6e112ec729e69f51ddf96b5f53b1d0c48756d1acf7cf1f8c3fe17d4af326d7b13c061940897d74",
+          "sha256": "39c3f66b6661e71878b6b488360cd1fcc94b71f2a2fc0b965fe67f0af91f18bd",
+          "sha1": "6652005a85d3b4d06cf233c39c9c2ae845cd7bab",
+          "md5": "aed53f998d2663648a6fcec069f2164b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-store-1.20.4-0.1.7-beta-javadoc.jar",
+          "url": "numen-store-1.20.4-0.1.7-beta-javadoc.jar",
+          "size": 139760,
+          "sha512": "a72e1465d9486c47956b65c212a8c561bef365beb911e9f856eb41eaa9179c9326bdfa5a46f27030927037fab828fcbe5de21d4519684eb93a11fe577f8b150e",
+          "sha256": "5ea8a3c4cb7c67b38fcb91aa00e8e7b2343856e4049f36fd137c4a9c28c9af5f",
+          "sha1": "faaf0d95677db171dbce7ac4781298ead8d4b92f",
+          "md5": "899da61f9b40556b91e28ac0e7cb1414"
+        }
+      ]
+    }
+  ]
+}
