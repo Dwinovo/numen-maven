@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-records-1.20.2",
+    "version": "0.1.7-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.20.2",
+          "version": {
+            "requires": "0.1.7-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-records-1.20.2-0.1.7-beta.jar",
+          "url": "numen-records-1.20.2-0.1.7-beta.jar",
+          "size": 30653,
+          "sha512": "6a915bd5e640fb628e5cab1dcbb2d44d46e77795a75f6c806727270aae82e6a6c9094f594110f318c40c04538756b243175cacee8371619aae8b5c7530aa46a4",
+          "sha256": "245865a716b5ddce89cb2842c4d273151a5eef4d899f5f2c19e8c23edce42dfb",
+          "sha1": "00ab357262a6c01c752a50a50ac484e757ef9b3f",
+          "md5": "1f98e082b0111ba4b5df9b8529553445"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-1.20.2",
+          "version": {
+            "requires": "0.1.7-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-records-1.20.2-0.1.7-beta.jar",
+          "url": "numen-records-1.20.2-0.1.7-beta.jar",
+          "size": 30653,
+          "sha512": "6a915bd5e640fb628e5cab1dcbb2d44d46e77795a75f6c806727270aae82e6a6c9094f594110f318c40c04538756b243175cacee8371619aae8b5c7530aa46a4",
+          "sha256": "245865a716b5ddce89cb2842c4d273151a5eef4d899f5f2c19e8c23edce42dfb",
+          "sha1": "00ab357262a6c01c752a50a50ac484e757ef9b3f",
+          "md5": "1f98e082b0111ba4b5df9b8529553445"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-records-1.20.2-0.1.7-beta-sources.jar",
+          "url": "numen-records-1.20.2-0.1.7-beta-sources.jar",
+          "size": 13750,
+          "sha512": "621f90c6c13e34930ee855583b980a43b12d813764a82b2de47efe1319580533623eeb9f8bfeb56a439eb971cff32ba2c694895e0dfdeaac10ef24879e6d0283",
+          "sha256": "e58218070953bbade094c910131039af38d829bb043e2d10945c24bec2c2ea52",
+          "sha1": "7b541f0875a6321cc9cb0c1106491b0b413c02a1",
+          "md5": "21320993dfdec4fcbfcb0f87d4e08ec0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-records-1.20.2-0.1.7-beta-javadoc.jar",
+          "url": "numen-records-1.20.2-0.1.7-beta-javadoc.jar",
+          "size": 155098,
+          "sha512": "b111aa0b24b2ed0d54119c703b7bccf3bc9962ae949afa14ad13e83f2868e3ddbc9e8f3d0a69b9bbd75ab2e253e214915785552266187718a24c8478be6c3831",
+          "sha256": "6b2890ec8e84bc7df9be2c8448c2ce1b35ceb06a2167f88d532153edcc4c283c",
+          "sha1": "920a1bbf765224170d4059202c547ba675f2e784",
+          "md5": "f165c4d25a250b96fa04242d9cc1e8fb"
+        }
+      ]
+    }
+  ]
+}
