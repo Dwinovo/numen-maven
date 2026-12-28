@@ -1,0 +1,290 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-api-fabric-26.4.1",
+    "version": "0.1.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-sqlite-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-records-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-social-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-script-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-agent-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-permission-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-lua-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-mcp-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ui-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-api-fabric-26.4.1-0.1.8-beta.jar",
+          "url": "numen-api-fabric-26.4.1-0.1.8-beta.jar",
+          "size": 21953474,
+          "sha512": "0c7921f5a017f1f5183dbf1135226ce0d544484f97fd0f5fdbe37c801390dfd864d7eccc421d7c194cf572282d7b12aa2a845717b336f459ecac858c09d7d00a",
+          "sha256": "d2958aed15b3afd60d647ad63a941e09469f740d079c1db7bf1c0ded204f561d",
+          "sha1": "839b5f47c7c879daba24c5ce0be66e91bd333e48",
+          "md5": "1d86ddadaef362f68fbf7025f2b65d5c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.170.0+26.4.1"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-sqlite-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-records-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-social-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-script-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-agent-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-permission-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-lua-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-mcp-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ui-26.4.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-api-fabric-26.4.1-0.1.8-beta.jar",
+          "url": "numen-api-fabric-26.4.1-0.1.8-beta.jar",
+          "size": 21953474,
+          "sha512": "0c7921f5a017f1f5183dbf1135226ce0d544484f97fd0f5fdbe37c801390dfd864d7eccc421d7c194cf572282d7b12aa2a845717b336f459ecac858c09d7d00a",
+          "sha256": "d2958aed15b3afd60d647ad63a941e09469f740d079c1db7bf1c0ded204f561d",
+          "sha1": "839b5f47c7c879daba24c5ce0be66e91bd333e48",
+          "md5": "1d86ddadaef362f68fbf7025f2b65d5c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-api-fabric-26.4.1-0.1.8-beta-sources.jar",
+          "url": "numen-api-fabric-26.4.1-0.1.8-beta-sources.jar",
+          "size": 3321394,
+          "sha512": "c377f639ed3d537ad43fe617aa71b06b181eacddbe24ce9f2b8e64e4040e769b3f4a53079b63ef4fe5c0058982a99bda781439a519b798fccf4b5173af814b53",
+          "sha256": "ff91a93052eb87d88a79371960cee9fdb04c2ac9da6babcb3376e3b3bb17be5b",
+          "sha1": "c57478b5c869d3535dc0891f613d2ddd717ffe5a",
+          "md5": "9b4ce172632316d33731e94f059a6331"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-api-fabric-26.4.1-0.1.8-beta-javadoc.jar",
+          "url": "numen-api-fabric-26.4.1-0.1.8-beta-javadoc.jar",
+          "size": 8967934,
+          "sha512": "c05edae85b87c096f50ecd58919350bfa32883e31ce57c0b476af11350a274ed02051e1beae30b0c5846f9ad453c5412f0bc1589c3fa3d180c176e981b43b868",
+          "sha256": "a91164dd8281e0dc0aaf5c11fee1b29066df821b4cc01ef368a663baa07ac05c",
+          "sha1": "d52f4658024ac93f2fead54ab0b00d2e23800a5c",
+          "md5": "0914cc028124ae9a43b131724c09a19d"
+        }
+      ]
+    }
+  ]
+}
