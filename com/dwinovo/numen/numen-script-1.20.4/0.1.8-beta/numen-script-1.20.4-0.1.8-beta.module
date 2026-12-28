@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-script-1.20.4",
+    "version": "0.1.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-1.20.4",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-script-1.20.4-0.1.8-beta.jar",
+          "url": "numen-script-1.20.4-0.1.8-beta.jar",
+          "size": 101532,
+          "sha512": "4ed7c68ab6da58ebd681d8f568ff1dc765eb631ec097c724abe442cbacf9eb0dd78aadc605941ba18ff1e91382473d1a15204981bae4065f86ff9e85745852c4",
+          "sha256": "5bba998fc071a9a083bf31e0c77e419b244b316030976078f4cb99e34c4fb504",
+          "sha1": "a1fbec771a186d5768e64d8275688f4e0f6fd94e",
+          "md5": "b8ce135851ca894d1895fd793123fdb1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-lua-1.20.4",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-ai-1.20.4",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-script-1.20.4-0.1.8-beta.jar",
+          "url": "numen-script-1.20.4-0.1.8-beta.jar",
+          "size": 101532,
+          "sha512": "4ed7c68ab6da58ebd681d8f568ff1dc765eb631ec097c724abe442cbacf9eb0dd78aadc605941ba18ff1e91382473d1a15204981bae4065f86ff9e85745852c4",
+          "sha256": "5bba998fc071a9a083bf31e0c77e419b244b316030976078f4cb99e34c4fb504",
+          "sha1": "a1fbec771a186d5768e64d8275688f4e0f6fd94e",
+          "md5": "b8ce135851ca894d1895fd793123fdb1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-script-1.20.4-0.1.8-beta-sources.jar",
+          "url": "numen-script-1.20.4-0.1.8-beta-sources.jar",
+          "size": 47009,
+          "sha512": "67727e4fa3217c6bc4bbb6454e6ddbb00dbe053082a1804ae49b6483cb723ecd3af551dd0ec3642acd2dc9491f408af7696d1f9ba16878ac4391ed66522c2079",
+          "sha256": "dbf16610381a915a6d0c295e9c47d934d061df5c7079686704abc84b157c4fa7",
+          "sha1": "28056ce02ccff97c60c8f0a7ca168d05935e4d43",
+          "md5": "c19b79654ad95d8f74996f095a813046"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-script-1.20.4-0.1.8-beta-javadoc.jar",
+          "url": "numen-script-1.20.4-0.1.8-beta-javadoc.jar",
+          "size": 296994,
+          "sha512": "5c83af03fc10f6430524cfebb218f6641ad0b575ddd2ea6cd61201cdbdd679989e1ab09c0aecf61952fc8e6096aff46c014db4e0dab2b307955a5b5a8aeb1f4c",
+          "sha256": "f80ce959e200bd84b8632ba2951f11825427954d9b618952ca43f4c0075521c5",
+          "sha1": "0db795d36277a65cb258d647688dca72ac6c25a5",
+          "md5": "f1d132f865f62573bfa3e8323b252f9e"
+        }
+      ]
+    }
+  ]
+}
