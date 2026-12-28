@@ -1,0 +1,127 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen_minecraft-fabric-1.21.1",
+    "version": "0.1.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-fabric-1.21.1-0.1.8-beta.jar",
+          "url": "numen_minecraft-fabric-1.21.1-0.1.8-beta.jar",
+          "size": 2078266,
+          "sha512": "0ac46f70c8e47a923d0c964b15437d93bb90775cbb9931822213b40bcc2f3bef51dd2f00ab743a8625287eea4eb2a78b65295db5f1f292c392e2019ea97ff25f",
+          "sha256": "52aa52d17635d8e9c7d9d2b64236bb0fed18377042f335f02a81da54ce0e25d5",
+          "sha1": "0cfccd1a41a4ef38c893c46de9c54b2113fd40a9",
+          "md5": "0d942dc0523b107d64941c3b098fc429"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-api-fabric-1.21.1",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.18.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.7+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen_minecraft-fabric-1.21.1-0.1.8-beta.jar",
+          "url": "numen_minecraft-fabric-1.21.1-0.1.8-beta.jar",
+          "size": 2078266,
+          "sha512": "0ac46f70c8e47a923d0c964b15437d93bb90775cbb9931822213b40bcc2f3bef51dd2f00ab743a8625287eea4eb2a78b65295db5f1f292c392e2019ea97ff25f",
+          "sha256": "52aa52d17635d8e9c7d9d2b64236bb0fed18377042f335f02a81da54ce0e25d5",
+          "sha1": "0cfccd1a41a4ef38c893c46de9c54b2113fd40a9",
+          "md5": "0d942dc0523b107d64941c3b098fc429"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-fabric-1.21.1-0.1.8-beta-sources.jar",
+          "url": "numen_minecraft-fabric-1.21.1-0.1.8-beta-sources.jar",
+          "size": 1351596,
+          "sha512": "21512fdcdf767d02807505b498a130377221bdc66546e191fe66c4123ce8c1b84a2dd97aa55d4656a40d00cf9d55bdc4e78a2707f8ab97cd5d791a6d970bd68f",
+          "sha256": "932600f502e703a1701f098583f38023c1e4b8b1bbf5617ca13a14adbde6bc06",
+          "sha1": "121a24a9dfd14c340eff0caad19b9f36660d8778",
+          "md5": "583985535d32da5c4859858bec360ca0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-fabric-1.21.1-0.1.8-beta-javadoc.jar",
+          "url": "numen_minecraft-fabric-1.21.1-0.1.8-beta-javadoc.jar",
+          "size": 2037968,
+          "sha512": "7eb557caa030df91950a17cad3a2bf2fadac85d2c84f8bbba8426012c3bb49b2a9b593b11ef451f33e56ded93714bfdd26c56f7f1b9a47b19925013717b18284",
+          "sha256": "8465cd22fb85403417a601d5f200063108897984a9943954b3053fe043665465",
+          "sha1": "ba7308156d14778ba2c6637710aa7a8dabcef35a",
+          "md5": "a5a18c5566aa0111305549cfbf4302ca"
+        }
+      ]
+    }
+  ]
+}
