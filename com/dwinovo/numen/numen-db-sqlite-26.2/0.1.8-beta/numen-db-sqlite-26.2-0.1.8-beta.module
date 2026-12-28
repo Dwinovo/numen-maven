@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-db-sqlite-26.2",
+    "version": "0.1.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-26.2",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-db-sqlite-26.2-0.1.8-beta.jar",
+          "url": "numen-db-sqlite-26.2-0.1.8-beta.jar",
+          "size": 2439,
+          "sha512": "05d6c41ac62a14d4820fbfe992793afe00453d3e5080727fcb66ae16aa21c7a9277186d58d5ca5ecb0b265897d55379028418e98698b5606d52750b37c78d702",
+          "sha256": "352cf4841e9779d518b9334cc453a4b9451349f661f4644e806c2746543574a0",
+          "sha1": "01a8671fe45496b5f38eafff57d4914260751907",
+          "md5": "9987474f7d66e6461fa3525d45b942d1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.xerial",
+          "module": "sqlite-jdbc",
+          "version": {
+            "requires": "3.54.1.0"
+          }
+        },
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-db-26.2",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-db-sqlite-26.2-0.1.8-beta.jar",
+          "url": "numen-db-sqlite-26.2-0.1.8-beta.jar",
+          "size": 2439,
+          "sha512": "05d6c41ac62a14d4820fbfe992793afe00453d3e5080727fcb66ae16aa21c7a9277186d58d5ca5ecb0b265897d55379028418e98698b5606d52750b37c78d702",
+          "sha256": "352cf4841e9779d518b9334cc453a4b9451349f661f4644e806c2746543574a0",
+          "sha1": "01a8671fe45496b5f38eafff57d4914260751907",
+          "md5": "9987474f7d66e6461fa3525d45b942d1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-db-sqlite-26.2-0.1.8-beta-sources.jar",
+          "url": "numen-db-sqlite-26.2-0.1.8-beta-sources.jar",
+          "size": 2312,
+          "sha512": "c3f96e05fe149a7d3130f24d43c211568779de18a5b5fae47863c2b0e1a60a1b9003370f283f6e01586d61b67866d106ed700bdb914b169b8e815d550923c482",
+          "sha256": "925da547280e5b631eee6ae09730be0758ac61cbda2e7975aac5f282c8998cf5",
+          "sha1": "3f07aeedaea9a1aca6daba85ff46818dd006e155",
+          "md5": "b8962075eda36136740bad35ca6732b0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-db-sqlite-26.2-0.1.8-beta-javadoc.jar",
+          "url": "numen-db-sqlite-26.2-0.1.8-beta-javadoc.jar",
+          "size": 4148174,
+          "sha512": "fdcc520c874b44651779ecf9543501b4d764168305e4addb545f74433eed37b992a2931cdef2ed5e57dfa72bdef60132dc54991b7ff227d513dd0a7d29092fcd",
+          "sha256": "6d2a5b47ae97df182fe3e2bf9be876de7a67cbcb65503a269f5dbf4e1809f4a9",
+          "sha1": "f1d2d9e192b098d61f9b3317935c992f92af953f",
+          "md5": "c13fdba710422097c3ab80408aa496c7"
+        }
+      ]
+    }
+  ]
+}
