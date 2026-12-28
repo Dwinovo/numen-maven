@@ -1,0 +1,113 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen_minecraft-neoforge-1.21.11",
+    "version": "0.1.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-neoforge-1.21.11-0.1.8-beta.jar",
+          "url": "numen_minecraft-neoforge-1.21.11-0.1.8-beta.jar",
+          "size": 2115430,
+          "sha512": "22bf88e65698e9876df7e7d6666c7f2965a61d876d8bbee7e064336cd382b2ec13907f53a1317b7d6c52726d799c270db3bef2965214a8262a1b1221da4601a9",
+          "sha256": "7a78cfc44cc5188667fa5ceb19a6534684f998e22466b88be9b7c9f1e99283f8",
+          "sha1": "ca439711b6d0f0b3aedaedfdea539b72f8a7abd5",
+          "md5": "867029e4515933b323f5b1d7f02d0388"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-api-neoforge-1.21.11",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen_minecraft-neoforge-1.21.11-0.1.8-beta.jar",
+          "url": "numen_minecraft-neoforge-1.21.11-0.1.8-beta.jar",
+          "size": 2115430,
+          "sha512": "22bf88e65698e9876df7e7d6666c7f2965a61d876d8bbee7e064336cd382b2ec13907f53a1317b7d6c52726d799c270db3bef2965214a8262a1b1221da4601a9",
+          "sha256": "7a78cfc44cc5188667fa5ceb19a6534684f998e22466b88be9b7c9f1e99283f8",
+          "sha1": "ca439711b6d0f0b3aedaedfdea539b72f8a7abd5",
+          "md5": "867029e4515933b323f5b1d7f02d0388"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-neoforge-1.21.11-0.1.8-beta-sources.jar",
+          "url": "numen_minecraft-neoforge-1.21.11-0.1.8-beta-sources.jar",
+          "size": 1348136,
+          "sha512": "a659a608bd378b3490f75f2c0a781e64922a12d62c739f01f0e4910872f93d82216c79b788d0f0db3c2687bcfbc06f177d9f19fa3f9bdbe34b131a533f3a6486",
+          "sha256": "4d599d0a5fe3af199fa3d6dce44692bdcd1c147050aed9ce11ca817ac2e27b99",
+          "sha1": "c5e155035d0d7d1b8203bca8d17b31c155f231af",
+          "md5": "6c9b0717cb10fdb09d9de1f296ba49d2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen_minecraft-neoforge-1.21.11-0.1.8-beta-javadoc.jar",
+          "url": "numen_minecraft-neoforge-1.21.11-0.1.8-beta-javadoc.jar",
+          "size": 2037352,
+          "sha512": "81c25686c2acfb0d5356e1ce70e0a7dbf670dd9501e397835e3bc14fc3e1ba90ffa8f5f5979d85e7e2ae4a7699a9626ee0b3835d5fa16150263a597dc7f9f133",
+          "sha256": "26933be827b4d5e9b23974e93937490ce967d64792c7ad324011e3207d630938",
+          "sha1": "9349e2a15f7e2e4838e2d5b57672d4817d7c0f22",
+          "md5": "3fa4381481d96019e1e1463a13e7aebd"
+        }
+      ]
+    }
+  ]
+}
