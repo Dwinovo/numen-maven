@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dwinovo.numen",
+    "module": "numen-mcp-1.20.2",
+    "version": "0.1.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.20.2",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.7"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-mcp-1.20.2-0.1.8-beta.jar",
+          "url": "numen-mcp-1.20.2-0.1.8-beta.jar",
+          "size": 212968,
+          "sha512": "70a7d55857ba7915a5e336a062ef2cfdff7606511e44439e31f8255ce187b32fd064fd7e4fbf3740fc277887f9962c94d828d3a80b9495629175785ea08c468f",
+          "sha256": "e4e6edf71ca3e85994c62ad2377abf41f3f3b407fbf57f99c3d267c636784de6",
+          "sha1": "82c90389417d57a74dc26a977c1f3642a2843638",
+          "md5": "ea7031c817ffcf721af654fff578eb2f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.dwinovo.numen",
+          "module": "numen-store-1.20.2",
+          "version": {
+            "requires": "0.1.8-beta"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.7"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "numen-mcp-1.20.2-0.1.8-beta.jar",
+          "url": "numen-mcp-1.20.2-0.1.8-beta.jar",
+          "size": 212968,
+          "sha512": "70a7d55857ba7915a5e336a062ef2cfdff7606511e44439e31f8255ce187b32fd064fd7e4fbf3740fc277887f9962c94d828d3a80b9495629175785ea08c468f",
+          "sha256": "e4e6edf71ca3e85994c62ad2377abf41f3f3b407fbf57f99c3d267c636784de6",
+          "sha1": "82c90389417d57a74dc26a977c1f3642a2843638",
+          "md5": "ea7031c817ffcf721af654fff578eb2f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-mcp-1.20.2-0.1.8-beta-sources.jar",
+          "url": "numen-mcp-1.20.2-0.1.8-beta-sources.jar",
+          "size": 108248,
+          "sha512": "2b8e347c2bb6084a98e864a72a385e3e501d4158c970bcee3efe2253041c99f90464ac6c63bd55017b8844d2a9b822c45bdad939218b0eae21be981c85c46e5e",
+          "sha256": "b52ad8b21f6d939c025380a50d9bb3a977db0d88f7080cfd02b45769f8042cf7",
+          "sha1": "1a7c97bff7e328fa3bd3b4eacf57b9a11c2666aa",
+          "md5": "4bda56e772323d5aefcaac3e72acc5a3"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "numen-mcp-1.20.2-0.1.8-beta-javadoc.jar",
+          "url": "numen-mcp-1.20.2-0.1.8-beta-javadoc.jar",
+          "size": 454115,
+          "sha512": "918b9890c578b1a57b6b12345d0504544a6060ae64332517fbef073c66f4fdf18ea0629d1bfe159d2a9efd533cb3a1162bc55e6caf5677ddc5a0d022da630530",
+          "sha256": "cc993101316c7c3f710afaef5091b15f8c0eeca3a980c7c91f3c5483a5bfa7fb",
+          "sha1": "446481f4639dba6aa03ee70961636184aab82436",
+          "md5": "4423f33eeced40a55a05e6888c26ed8d"
+        }
+      ]
+    }
+  ]
+}
